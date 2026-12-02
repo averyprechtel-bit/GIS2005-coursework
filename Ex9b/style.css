@@ -1,0 +1,28 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+.container {
+  display: grid;
+  min-height: 100%;
+  grid-template-rows: 60px 1fr 60px;
+}
+
+.header,
+.footer {
+  background-color: steelblue;
+}
+
+.header {
+  text-align: center;
+}
+
+.content-body {
+  background-color: forestgreen;
+}
+
+.footer {
+  text-align: left;
+}
