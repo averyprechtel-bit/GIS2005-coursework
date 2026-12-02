@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boulder Hiking</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 1.5rem;
+      color: #18271f;
+      background: #f5f6f2;
+      font: 1rem/1.5 system-ui, sans-serif;
+    }
+
+    main {
+      max-width: 800px;
+      margin-inline: auto;
+    }
+
+    .banner {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 1;
+      object-fit: cover;
+    }
+
+    arcgis-map {
+      display: block;
+      width: 800px;
+      max-width: 100%;
+      height: 400px;
+    }
+  </style>
+  <script type="module" src="https://js.arcgis.com/5.1/"></script>
+</head>
+<body>
+  <main>
+    <h1>Boulder Hiking</h1>
+    <img class="banner" src="boulder-hiking-banner.jpg" alt="Boulder hiking trails and nearby streets">
+    <arcgis-map item-id="c44cc6d5195549dab72dace7e6874ba7" portal-url="https://frccgis.maps.arcgis.com">
+      <arcgis-zoom slot="top-left"></arcgis-zoom>
+    </arcgis-map>
+    <section aria-labelledby="layers">
+      <h2 id="layers">Map layers</h2>
+      <ul>
+        <li>Buildings</li>
+        <li>Trails by horse access</li>
+        <li>Trailheads</li>
+        <li>OSMP Properties — City of Boulder Open Data</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
